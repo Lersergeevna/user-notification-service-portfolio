@@ -1,0 +1,15 @@
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\config\KafkaListenerConfiguration.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\config\KafkaTopicConfiguration.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\controller\NotificationController.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\dto\ApiErrorResponse.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\dto\NotificationOperation.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\dto\SendNotificationRequest.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\dto\UserNotificationEvent.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\exception\GlobalExceptionHandler.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\exception\NotificationDeliveryException.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\kafka\NotificationKafkaListener.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\NotificationServiceApplication.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\service\EmailNotificationService.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\service\NotificationDispatchService.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\service\NotificationMessageConstants.java
+C:\Users\Lera\IdeaProjects\user-notification-service-5-6-7\user-notification-services-5\notification-service\src\main\java\notificationservice\service\NotificationMessageFactory.java
