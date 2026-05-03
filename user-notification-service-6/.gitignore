@@ -1,1 +1,7 @@
+cat > .gitignore <<'EOF'
+.idea/
 target/
+**/target/
+*.class
+*.log
+EOF
