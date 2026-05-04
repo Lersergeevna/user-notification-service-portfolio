@@ -2,6 +2,7 @@ package notificationservice.api;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 import jakarta.mail.internet.MimeMessage;
@@ -37,7 +38,12 @@ class NotificationEmailApiSuccessIntegrationTest extends AbstractGreenMailIntegr
         mockMvc.perform(post("/api/notifications/email")
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(requestBody))
-                .andExpect(status().isAccepted());
+                .andExpect(status().isAccepted())
+                .andExpect(jsonPath("$.message").value("Уведомление принято в обработку."))
+                .andExpect(jsonPath("$.email").value("Lera@Example.com"))
+                .andExpect(jsonPath("$.operation").value("CREATED"))
+                .andExpect(jsonPath("$._links.self.href").exists())
+                .andExpect(jsonPath("$._links.send-email.href").exists());
 
         MimeMessage[] receivedMessages = waitForEmails(1, 5000);
         assertThat(receivedMessages).hasSize(1);

@@ -109,11 +109,20 @@ public class GlobalExceptionHandler {
         ApiErrorResponse response = new ApiErrorResponse(
                 LocalDateTime.now(),
                 status.value(),
-                status.getReasonPhrase(),
+                getRussianReason(status),
                 message,
                 request.getRequestURI(),
                 details
         );
         return ResponseEntity.status(status).body(response);
+    }
+
+    private String getRussianReason(HttpStatus status) {
+        return switch (status) {
+            case BAD_REQUEST -> "Некорректный запрос";
+            case SERVICE_UNAVAILABLE -> "Сервис недоступен";
+            case INTERNAL_SERVER_ERROR -> "Внутренняя ошибка сервера";
+            default -> "Ошибка";
+        };
     }
 }
